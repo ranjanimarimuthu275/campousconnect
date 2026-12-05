@@ -1,32 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dashboard | CampusConnect</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | CampusConnect</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><a class="brand" href="index.html">CampusConnect</a><nav class="nav"><a
-href="index.html">Dashboard</a><a href="profile.html">Profile</a><a
-href="courses.html">Courses</a><a href="assignments.html">Assignments</a><a
-href="attendance.html">Attendance</a><a href="announcements.html">Announcements</a>
-</nav></header>
-<main class="container">
-<section class="hero">
-<p>YOUR LEARNING JOURNEY</p>
-<h1>Welcome to CampusConnect</h1>
-<p>Learn, collaborate and achieve your goals.</p>
-</section>
-<section class="grid">
-<article class="card"><h2>Courses</h2><p>Explore learning resources.</p>
-</article>
-<article class="card"><h2>Assignments</h2><p>Manage your study tasks.</p>
-</article>
-<article class="card"><h2>Attendance</h2><p>Track your attendance.</p>
-</article>
-</section>
-</main>
-<footer>CampusConnect • Student Learning Portal</footer>
+  <header><a class="brand" href="index.html">CampusConnect</a><nav class="nav"><a href="index.html">Dashboard</a><a href="profile.html">Profile</a><a href="courses.html">Courses</a><a href="assignments.html">Assignments</a><a href="attendance.html">Attendance</a><a href="announcements.html">Announcements</a></nav></header>
+  <main class="container">
+    <section class="hero">
+      <p>YOUR LEARNING JOURNEY</p>
+      <h1>Welcome to CampusConnect</h1>
+      <p id="today"></p>
+      <button id="themeBtn" type="button">Dark mode</button>
+    </section>
+    <section class="grid">
+      <article class="card"><h2>Courses</h2><p>Explore learning resources.</p><a href="courses.html">View courses</a></article>
+      <article class="card"><h2>Assignments</h2><p>Manage your study tasks.</p><a href="assignments.html">View assignments</a></article>
+      <article class="card"><h2>Attendance</h2><p>Track your attendance.</p><a href="attendance.html">View attendance</a></article>
+      <article class="card"><h2>Profile</h2><p>Save your student details.</p><a href="profile.html">View profile</a></article>
+      <article class="card"><h2>Announcements</h2><p>Read campus updates.</p><a href="announcements.html">View updates</a></article>
+    </section>
+  </main>
+  <footer>CampusConnect • Student Learning Portal</footer>
+  <script src="script.js"></script>
 </body>
 </html>
